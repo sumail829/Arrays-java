@@ -4,18 +4,19 @@ class SelectionSort{
 
     static void sort(int[] arr){
         int n=arr.length;
-
+                                                                                    // arr={14,3,15,5,16,6}
         for(int i=0;i<n-1;i++){
 
-            int min_ind=i;
-            for(int j=i+1;j<n;j++){
-                if(arr[j]<arr[min_ind]){
-                    min_ind=j;
+            int min_ind=i;                                                      //min_ind=0;
+            for(int j=i+1;j<n;j++) {                                             //j=1
+                if (arr[j] < arr[min_ind]) {                                    //3<14   true
+                    min_ind = j;                                              //min_ind=1
                 }
-                int temp=arr[i];
-                arr[i]=arr[min_ind];
-                arr[min_ind]=temp;
             }
+                int temp=arr[i];                                            //temp=14
+                arr[i]=arr[min_ind];                                        //arr[i]=3
+                arr[min_ind]=temp;                                          //arr[min_ind]=14
+
         }
     }
         static void printArr(int[] arr){
